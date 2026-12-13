@@ -2,6 +2,8 @@
 
 A portable app installer that runs completely from a USB stick. The installers live on the stick, so you can set up any Windows PC, even without internet.
 
+![USB App Installer main window](screenshot-main.png)
+
 ## Features
 
 - **About 100 apps**: browsers, runtimes (VC++, .NET, Java), remote tools, diagnostics, office, media, creative and development tools. You can add your own installers too.
