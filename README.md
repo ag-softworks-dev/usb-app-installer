@@ -9,7 +9,7 @@ A portable app installer that runs completely from a USB stick. The installers l
 - **Check and update**: checks online for newer versions first, then offers to download only the apps that have one, and removes the old installers from the stick.
 - **Cleaner**: finds leftovers of uninstalled apps, caches, temp files, old logs and the largest folders. Nothing is removed until you tick it. Choose the Recycle Bin or delete for good, and see a list of what was removed.
 - **Drivers helper** and optional **Windows tweaks**.
-- **English and Latvian**, switched with one click.
+- **Multiple languages**, switched with one click.
 - **Linux version** that installs apps from the same stick.
 
 ## Getting started
